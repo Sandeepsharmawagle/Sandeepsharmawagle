@@ -1,172 +1,125 @@
-<!-- <div align="center">
-  
-  <img src="My Pic.jpeg" alt="Sandeep Sharma" width="200" style="border-radius: 50%;" />
-  
-  # Hey there! I'm Sandeep Sharma 👋
-  
-  ### Full-Stack MERN Developer | Problem Solver | Continuous Learner
-  
-  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sandeepsharma.vercel.app)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandiipsharma)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sandeepsharmawagle)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandipsharm4321@gmail.com)
+<div align="center">
+
+# 👋 Hey, I'm Sandeep Sharma
+
+### Full-Stack Developer · Product Builder · Lifelong Learner
+
+I build modern web applications, reliable APIs, and thoughtful digital experiences.
+
+<a href="https://github.com/Sandeepsharmawagle">
+  <img src="https://img.shields.io/badge/GitHub-Sandeepsharmawagle-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/sandiipsharma">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:sandipsharm4321@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="tel:+918750481020">
+  <img src="https://img.shields.io/badge/Phone-%2B91%2087504%2081020-16A34A?style=for-the-badge&logo=phonepe&logoColor=white" alt="Phone"/>
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:111827,50:ea580c,100:fb923c&height=3&section=header" width="100%" alt=""/>
 
 </div>
 
----
+## 🧑‍💻 About Me
 
-## 🚀 About Me
+- 🚀 Full-stack developer focused on building useful, scalable web applications.
+- 🧩 Enjoy working across frontend interfaces, backend services, APIs, authentication, and database design.
+- 🛠️ Interested in system design, cloud infrastructure, DevOps, and AI-powered applications.
+- 📚 Always learning, experimenting, and improving through hands-on projects.
+- 🤝 Open to collaborating on meaningful products and developer projects.
 
-```javascript
-const sandeep = {
-    pronouns: "He" | "Him",
-    location: "Faridabad, India",
-    education: "BCA @ DAV Centenary College (2023-2026)",
-    currentFocus: ["Next.js", "TypeScript", "System Design"],
-    funFact: "I debug with console.log and I'm not ashamed 😄"
-};
-```
-
-I'm a passionate **Full-Stack Developer** who loves turning ideas into reality through clean, efficient code. Currently pursuing my BCA while building real-world applications that solve actual problems.
-
-- 🔭 Currently working on **premium web applications** with modern tech stacks
-- 🌱 Learning **Next.js 14+**, **TypeScript**, and **DSA with Java**
-- 💡 Interested in **3D Web Experiences**, **UI/UX Design**, and **System Architecture**
-- ⚡ Fun fact: I believe great code is like great poetry — elegant and purposeful
-
----
-
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
 <div align="center">
 
 ### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,go" alt="Languages"/>
 
 ### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,figma" alt="Frontend technologies"/>
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mongodb,postgres,mysql,redis" alt="Backend and databases"/>
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### Tools, Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vercel,jenkins" alt="Tools and DevOps"/>
 
 </div>
 
----
-
-## 🎯 Featured Projects
+## 📊 GitHub at a Glance
 
 <div align="center">
 
-| Project | Description | Tech Stack | Links |
-|---------|-------------|------------|-------|
-| **TheMathy** | Interactive math learning platform | React, Node.js, MongoDB | [Live](https://www.themathy.com/) |
-| **DigiPratham** | Digital solutions platform | React, Express, Tailwind | [Live](https://digipratham.netlify.app/) |
-| **E-Commerce Store** | Full-featured online store | MERN Stack | [Live](https://ecommerce-lemon-eight-47.vercel.app/) |
+<a href="https://github.com/Sandeepsharmawagle">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sandeepsharmawagle&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/Sandeepsharmawagle">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandeepsharmawagle&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+</a>
+
+<br/>
+
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=Sandeepsharmawagle&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=Sandeepsharmawagle&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies"/>
+</a>
 
 </div>
 
----
+> **Note:** These cards load from third-party services and display data from your public GitHub activity. They may take time to update or occasionally be unavailable.
 
-## 📊 GitHub Stats
+## 🔥 What I Like Building
 
-<div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=Sandeepsharmawagle&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sandeepsharmawagle&theme=radical&hide_border=true&background=0D1117&ring=F85D7F&fire=F85D7F&currStreakLabel=F85D7F" alt="GitHub Streak" height="165" />
-  
-</div>
+- 🌐 Full-stack web applications with React, Next.js, Node.js, and TypeScript
+- 🔐 Authentication, authorization, REST APIs, and backend integrations
+- 📈 CRM, dashboard, booking, and business workflow platforms
+- 🤖 AI integrations, automation tools, and intelligent product features
+- ☁️ Deployment workflows, containers, and scalable application architecture
 
-<div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandeepsharmawagle&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F" alt="Top Languages" />
-  
-</div>
+## 🚀 Featured Projects
 
----
+Explore my repositories to see what I'm building and learning:
 
-## 🏆 GitHub Trophies
+- **[Browse all repositories](https://github.com/Sandeepsharmawagle?tab=repositories)** — projects, experiments, and source code.
+- **[Explore my contributions](https://github.com/Sandeepsharmawagle?tab=overview&from=2020-01-01&to=2026-12-31)** — activity and contributions on GitHub.
 
-<div align="center">
-  
-  <img src="https://github-profile-trophy.vercel.app/?username=Sandeepsharmawagle&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
-  
-</div>
+_Add specific projects here with a short description, tech stack, and live demo link as you choose which repositories to feature._
 
----
+## 🤝 Let's Connect
 
-## 📈 Contribution Graph
-
-<div align="center">
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandeepsharmawagle&theme=redical&hide_border=true&bg_color=0D1117&color=F85D7F&line=F85D7F&point=FFFFFF" alt="Contribution Graph" />
-  
-</div>
-
----
-
-## 🎓 Education
-
-```
-📚 Bachelor of Computer Applications (BCA)
-🏫 DAV Centenary College, Faridabad
-🎯 MDU Rohtak University
-📅 2023 - 2026 (Expected)
-📊 CGPA: 7.1
-```
-
----
-
-## 🌱 Currently Learning
-
-- 🔥 **Next.js 14+** with App Router & Server Components
-- 📘 **TypeScript** for type-safe development
-- 🧮 **Data Structures & Algorithms** with Java
-- 🎨 **3D Web Development** with Three.js & React Three Fiber
-
----
-
-## 💬 Let's Connect!
+Have an idea, collaboration, or opportunity? Feel free to reach out.
 
 <div align="center">
 
-I'm always open to interesting conversations and collaboration opportunities!
-
-Whether you want to discuss tech, have a project idea, or just want to say hi — feel free to reach out.
-
-**📧 Email:** [sandipsharm4321@gmail.com](mailto:sandipsharm4321@gmail.com)
-
-<br />
-
-![Profile Views](https://komarev.com/ghpvc/?username=Sandeepsharmawagle&color=F85D7F&style=for-the-badge&label=PROFILE+VIEWS)
+<a href="https://www.linkedin.com/in/sandiipsharma">
+  <img src="https://img.shields.io/badge/LinkedIn-Sandeep%20Sharma-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+<a href="mailto:sandipsharm4321@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-sandipsharm4321%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="tel:+918750481020">
+  <img src="https://img.shields.io/badge/Phone-%2B91%2087504%2081020-16A34A?style=for-the-badge&logo=phonepe&logoColor=white" alt="Phone"/>
+</a>
+<a href="https://github.com/Sandeepsharmawagle">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
 </div>
 
 ---
 
 <div align="center">
-  
-  ### "Code is like humor. When you have to explain it, it's bad." — Cory House
-  
-  <br />
-  
-  **Thanks for visiting! ⭐ Star my repos if you find them useful!**
-  
-</div> -->
+
+*“Build consistently. Learn continuously. Make things that matter.”*
+
+<img src="https://komarev.com/ghpvc/?username=Sandeepsharmawagle&style=flat-square&color=ea580c&label=Profile%20views" alt="Profile views"/>
+
+</div>
