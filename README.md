@@ -89,6 +89,50 @@ That work shaped how I think about engineering:
 
 <br/>
 
+## ✦ Experience
+
+<table>
+<tr>
+<td width="26%" valign="top"><b>Sep 2026 — Present</b></td>
+<td valign="top">
+
+### Full-Stack Developer · Infomint Solutions
+
+Building and running production web platforms end to end — interface, APIs, database and deployment.
+
+- Develop features across Next.js / React frontends and Node.js / Express services
+- Design PostgreSQL schemas with Prisma and ship safe, additive migrations
+- Build automation: lead routing, WhatsApp messaging queues and AI-assisted agents
+- Deploy and operate the stack with Docker Compose and Nginx on Linux servers
+
+</td>
+</tr>
+<tr>
+<td width="26%" valign="top"><b>Jun 2026 — Sep 2026</b></td>
+<td valign="top">
+
+### Full-Stack Intern · SRJ Global Technology
+
+- Built and maintained full-stack features across frontend and backend
+- Worked with REST APIs, databases and authentication flows
+
+</td>
+</tr>
+<tr>
+<td width="26%" valign="top"><b>Feb 2026 — Jun 2026</b></td>
+<td valign="top">
+
+### Full-Stack Intern · TransferX
+
+- Developed web application features from UI to API
+- Learned production workflows: version control, code review and deployment
+
+</td>
+</tr>
+</table>
+
+<br/>
+
 ## ✦ Featured Work
 
 ### ◆ Business Operations Platform
@@ -141,15 +185,15 @@ That work shaped how I think about engineering:
 </table>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Next.js-0D0D0D?style=flat-square&logo=nextdotjs&logoColor=D4AF37" alt="Next.js"/>
-<img src="https://img.shields.io/badge/React-0D0D0D?style=flat-square&logo=react&logoColor=D4AF37" alt="React"/>
-<img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&logo=typescript&logoColor=D4AF37" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/Node.js-0D0D0D?style=flat-square&logo=nodedotjs&logoColor=D4AF37" alt="Node.js"/>
-<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=D4AF37" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Prisma-0D0D0D?style=flat-square&logo=prisma&logoColor=D4AF37" alt="Prisma"/>
-<img src="https://img.shields.io/badge/Redis-0D0D0D?style=flat-square&logo=redis&logoColor=D4AF37" alt="Redis"/>
-<img src="https://img.shields.io/badge/Docker-0D0D0D?style=flat-square&logo=docker&logoColor=D4AF37" alt="Docker"/>
-<img src="https://img.shields.io/badge/Nginx-0D0D0D?style=flat-square&logo=nginx&logoColor=D4AF37" alt="Nginx"/>
+<img src="https://img.shields.io/badge/Next.js-0D0D0D?style=for-the-badge&logo=nextdotjs&logoColor=D4AF37" alt="Next.js"/>
+<img src="https://img.shields.io/badge/React-0D0D0D?style=for-the-badge&logo=react&logoColor=D4AF37" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=for-the-badge&logo=typescript&logoColor=D4AF37" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Node.js-0D0D0D?style=for-the-badge&logo=nodedotjs&logoColor=D4AF37" alt="Node.js"/>
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=D4AF37" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Prisma-0D0D0D?style=for-the-badge&logo=prisma&logoColor=D4AF37" alt="Prisma"/>
+<img src="https://img.shields.io/badge/Redis-0D0D0D?style=for-the-badge&logo=redis&logoColor=D4AF37" alt="Redis"/>
+<img src="https://img.shields.io/badge/Docker-0D0D0D?style=for-the-badge&logo=docker&logoColor=D4AF37" alt="Docker"/>
+<img src="https://img.shields.io/badge/Nginx-0D0D0D?style=for-the-badge&logo=nginx&logoColor=D4AF37" alt="Nginx"/>
 </p>
 
 <br/>
@@ -174,12 +218,12 @@ That work shaped how I think about engineering:
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Sandeepsharmawagle&background=0D0D0D&border=D4AF37&ring=D4AF37&fire=D4AF37&currStreakNum=FFFFFF&currStreakLabel=D4AF37&sideNums=FFFFFF&sideLabels=D4AF37&dates=A3A3A3&stroke=262626&border_radius=12&date_format=j%20M%5B%20Y%5D" alt="Contribution streak" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=Sandeepsharmawagle&background=0D0D0D&border=D4AF37&ring=D4AF37&fire=D4AF37&currStreakNum=FFFFFF&currStreakLabel=D4AF37&sideNums=FFFFFF&sideLabels=D4AF37&dates=A3A3A3&stroke=262626&border_radius=12&date_format=j%20M%5B%20Y%5D" alt="Contribution streak" width="560"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sandeepsharmawagle&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D0D0D&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5&ring_color=D4AF37&border_color=D4AF37&border_radius=12&custom_title=Sandeep%27s%20GitHub%20Stats" alt="GitHub stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandeepsharmawagle&layout=compact&langs_count=8&bg_color=0D0D0D&title_color=D4AF37&text_color=E5E5E5&border_color=D4AF37&border_radius=12" alt="Most used languages" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Sandeepsharmawagle&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D0D0D&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5&ring_color=D4AF37&border_color=D4AF37&border_radius=12&custom_title=Sandeep%27s%20GitHub%20Stats" alt="GitHub stats" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandeepsharmawagle&layout=compact&langs_count=8&bg_color=0D0D0D&title_color=D4AF37&text_color=E5E5E5&border_color=D4AF37&border_radius=12" alt="Most used languages" height="150"/>
 
 <br/><br/>
 
