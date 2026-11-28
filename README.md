@@ -212,6 +212,8 @@ Building and running production web platforms end to end — interface, APIs, da
 
 ## ✦ GitHub Activity
 
+<p align="center"><sub>Real numbers from my GitHub account, regenerated every day.</sub></p>
+
 <div align="center">
 
 <img src="profile-3d-contrib/profile-customize.svg" alt="3D contribution graph" width="100%"/>
@@ -222,8 +224,8 @@ Building and running production web platforms end to end — interface, APIs, da
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sandeepsharmawagle&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D0D0D&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5&ring_color=D4AF37&border_color=D4AF37&border_radius=12&custom_title=Sandeep%27s%20GitHub%20Stats" alt="GitHub stats" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandeepsharmawagle&layout=compact&langs_count=8&bg_color=0D0D0D&title_color=D4AF37&text_color=E5E5E5&border_color=D4AF37&border_radius=12" alt="Most used languages" height="150"/>
+<img src="assets/overview.svg" alt="Contribution overview" width="49%"/>
+<img src="assets/languages.svg" alt="Languages I commit in" width="49%"/>
 
 <br/><br/>
 
