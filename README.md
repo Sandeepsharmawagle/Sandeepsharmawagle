@@ -170,6 +170,10 @@ That work shaped how I think about engineering:
 
 <div align="center">
 
+<img src="profile-3d-contrib/profile-customize.svg" alt="3D contribution graph" width="100%"/>
+
+<br/><br/>
+
 <img src="https://streak-stats.demolab.com?user=Sandeepsharmawagle&background=0D0D0D&border=D4AF37&ring=D4AF37&fire=D4AF37&currStreakNum=FFFFFF&currStreakLabel=D4AF37&sideNums=FFFFFF&sideLabels=D4AF37&dates=A3A3A3&stroke=262626&border_radius=12&date_format=j%20M%5B%20Y%5D" alt="Contribution streak" width="100%"/>
 
 <br/><br/>
