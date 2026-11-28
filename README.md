@@ -197,16 +197,16 @@ That work shaped how I think about engineering:
 
 <table>
 <tr>
-<td>🌐 &nbsp;Full-stack products with React, Next.js, Node.js and TypeScript</td>
-<td>📈 &nbsp;CRM, booking, scheduling and internal workflow tools</td>
+<td><img src="https://api.iconify.design/ph/globe-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Full-stack products with React, Next.js, Node.js and TypeScript</td>
+<td><img src="https://api.iconify.design/ph/kanban-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;CRM, booking, scheduling and internal workflow tools</td>
 </tr>
 <tr>
-<td>🔐 &nbsp;Authentication, authorisation and role-based access</td>
-<td>🤖 &nbsp;Messaging, automation and AI-assisted features</td>
+<td><img src="https://api.iconify.design/ph/shield-check-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Authentication, authorisation and role-based access</td>
+<td><img src="https://api.iconify.design/ph/robot-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Messaging, automation and AI-assisted features</td>
 </tr>
 <tr>
-<td>☁️ &nbsp;Deployment pipelines and self-hosted infrastructure</td>
-<td>📊 &nbsp;Dashboards that turn raw data into decisions</td>
+<td><img src="https://api.iconify.design/ph/cloud-arrow-up-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Deployment pipelines and self-hosted infrastructure</td>
+<td><img src="https://api.iconify.design/ph/chart-line-up-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Dashboards that turn raw data into decisions</td>
 </tr>
 </table>
 
@@ -214,9 +214,9 @@ That work shaped how I think about engineering:
 
 ## ✦ Currently
 
-- 🧠 &nbsp;Going deeper into **system design** and distributed systems
-- 🤖 &nbsp;Building **AI agents** that are reliable, predictable and safe with customers
-- 🔭 &nbsp;Improving **observability** and safer release processes
+- <img src="https://api.iconify.design/ph/brain-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Going deeper into **system design** and distributed systems
+- <img src="https://api.iconify.design/ph/sparkle-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Building **AI agents** that are reliable, predictable and safe with customers
+- <img src="https://api.iconify.design/ph/binoculars-duotone.svg?color=%23D4AF37&width=22" width="22" align="absmiddle" alt=""/> &nbsp;Improving **observability** and safer release processes
 
 <br/>
 
