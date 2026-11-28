@@ -20,6 +20,18 @@
 
 ## ✦ About Me
 
+<table>
+<tr>
+<td width="34%" valign="top" align="center">
+
+<img src="My%20Pic.jpeg" alt="Sandeep Sharma" width="260"/>
+
+**Sandeep Sharma**<br/>
+<sub>Full-Stack Developer · India</sub>
+
+</td>
+<td width="66%" valign="top">
+
 I build software that real businesses run on every single day.
 
 My recent focus has been a **multi-tenant operations platform** for a video-production and sales company — one system that carries a customer from their very first WhatsApp enquiry, through sales, onboarding, scripting, shoot scheduling and editing, all the way to the final delivered video and the invoice that follows it. Dozens of people across sales, production, HR and management work inside it daily.
@@ -31,6 +43,10 @@ That work shaped how I think about engineering:
 > **Systems people can operate.** Clear configuration switches, readable logs and behaviour a non-developer can reason about.
 >
 > **Shipping safely.** Small, well-described commits, type-checked builds, additive database migrations — and a backup before every deploy.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
