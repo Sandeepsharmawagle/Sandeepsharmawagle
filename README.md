@@ -179,7 +179,7 @@ That work shaped how I think about engineering:
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandeepsharmawagle&bg_color=0D0D0D&color=E5E5E5&line=D4AF37&point=FFFFFF&area=true&area_color=D4AF37&title_color=D4AF37&hide_border=false&border_color=D4AF37&radius=12&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%"/>
+<a href="https://github.com/Sandeepsharmawagle"><img src="https://ghchart.rshah.org/D4AF37/Sandeepsharmawagle" alt="Contribution calendar" width="100%"/></a>
 
 <br/><br/>
 
