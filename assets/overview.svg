@@ -15,11 +15,11 @@
     <text x="28" y="136" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#A89F8A" letter-spacing="1.1">CONTRIBUTIONS</text>
   </g>
   <g class="in" style="animation-delay:0.08s">
-    <text x="178" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">282</text>
+    <text x="178" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">2,130</text>
     <text x="178" y="136" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#A89F8A" letter-spacing="1.1">COMMITS</text>
   </g>
   <g class="in" style="animation-delay:0.16s">
-    <text x="328" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">2</text>
+    <text x="328" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">9</text>
     <text x="328" y="136" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#A89F8A" letter-spacing="1.1">PULL REQUESTS</text>
   </g>
   <g class="in" style="animation-delay:0.24s">
@@ -27,11 +27,11 @@
     <text x="28" y="190" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#A89F8A" letter-spacing="1.1">CODE REVIEWS</text>
   </g>
   <g class="in" style="animation-delay:0.32s">
-    <text x="178" y="172" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">1,874</text>
+    <text x="178" y="172" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">0</text>
     <text x="178" y="190" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#A89F8A" letter-spacing="1.1">IN PRIVATE REPOS</text>
   </g>
   <g class="in" style="animation-delay:0.40s">
-    <text x="328" y="172" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">27</text>
+    <text x="328" y="172" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#F5F0E1">44</text>
     <text x="328" y="190" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#A89F8A" letter-spacing="1.1">REPOSITORIES</text>
   </g>
 </svg>
