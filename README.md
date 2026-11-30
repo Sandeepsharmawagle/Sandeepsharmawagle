@@ -58,9 +58,24 @@ My recent focus has been a **multi-tenant operations platform** for a video-prod
 
 <br/>
 
+| Discipline | What I do |
+| :--- | :--- |
+| **Product UI** | Role-based dashboards, data-dense tables, responsive layouts, dark and light themes, real-time updates |
+| **APIs & Business Logic** | REST services in Node.js / Express, validation, role-based access, multi-tenant data isolation |
+| **Data** | PostgreSQL schema design with Prisma, safe migrations, reporting queries, Redis caching |
+| **Real-time & Messaging** | Socket.IO, WhatsApp automation, rate-limited outbound queues, background jobs |
+| **AI** | LLM-powered agents for intake and replies, prompt design, guardrails against leaks and spam |
+| **DevOps** | Docker Compose deployments, Nginx, Ubuntu servers, backups, cron jobs with run history |
+
+<br/>
+
 ## ✦ GitHub Activity
 
 <div align="center">
+
+<img src="profile-3d-contrib/profile-customize.svg" alt="3D contribution graph" width="100%"/>
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Sandeepsharmawagle&background=0D0D0D&border=D4AF37&ring=D4AF37&fire=D4AF37&currStreakNum=FFFFFF&currStreakLabel=D4AF37&sideNums=FFFFFF&sideLabels=D4AF37&dates=A3A3A3&stroke=262626&border_radius=12&date_format=j%20M%5B%20Y%5D" alt="Contribution streak" width="560"/>
 
