@@ -88,49 +88,6 @@ That work shaped how I think about engineering:
 | **DevOps** | Docker Compose deployments, Nginx, Ubuntu servers, backups, cron jobs with run history |
 
 <br/>
-
-## ✦ Experience
-
-<table>
-<tr>
-<td width="26%" valign="top"><b>Sep 2026 — Present</b></td>
-<td valign="top">
-
-### Full-Stack Developer · Infomint Solutions
-
-Building and running production web platforms end to end — interface, APIs, database and deployment.
-
-- Develop features across Next.js / React frontends and Node.js / Express services
-- Design PostgreSQL schemas with Prisma and ship safe, additive migrations
-- Build automation: lead routing, WhatsApp messaging queues and AI-assisted agents
-- Deploy and operate the stack with Docker Compose and Nginx on Linux servers
-
-</td>
-</tr>
-<tr>
-<td width="26%" valign="top"><b>Jun 2026 — Sep 2026</b></td>
-<td valign="top">
-
-### Full-Stack Intern · SRJ Global Technology
-
-- Built and maintained full-stack features across frontend and backend
-- Worked with REST APIs, databases and authentication flows
-
-</td>
-</tr>
-<tr>
-<td width="26%" valign="top"><b>Feb 2026 — Jun 2026</b></td>
-<td valign="top">
-
-### Full-Stack Intern · TransferX
-
-- Developed web application features from UI to API
-- Learned production workflows: version control, code review and deployment
-
-</td>
-</tr>
-</table>
-
 <br/>
 
 ## ✦ Featured Work
