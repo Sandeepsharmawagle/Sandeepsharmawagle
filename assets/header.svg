@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Sandeep Sharma — Full-Stack Developer">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8912F"/>
+      <stop offset="0.5" stop-color="#F1D78A"/>
+      <stop offset="1" stop-color="#B8912F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="219" rx="16" fill="#0D0D0D" stroke="#D4AF37" stroke-opacity="0.45"/>
+  <text x="450" y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="600" letter-spacing="1" fill="url(#gold)">Sandeep Sharma</text>
+  <rect x="330" y="122" width="240" height="1" fill="url(#line)"/>
+  <text x="450" y="156" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#E5E5E5">FULL-STACK DEVELOPER  ·  PRODUCT ENGINEER</text>
+  <text x="450" y="186" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#A3A3A3">I build the platforms businesses run on.</text>
+</svg>

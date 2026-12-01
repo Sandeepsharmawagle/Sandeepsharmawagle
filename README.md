@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=34&duration=3000&pause=1200&color=D4AF37&center=true&vCenter=true&width=720&height=60&lines=Sandeep+Sharma;Full-Stack+Developer;I+build+platforms+businesses+run+on" alt="Sandeep Sharma — Full-Stack Developer" />
+<img src="assets/header.svg" alt="Sandeep Sharma — Full-Stack Developer · Product Engineer" width="100%"/>
 
-**Full-Stack Developer &nbsp;·&nbsp; Product Engineer**
-
-*From the first pixel to the production server — interface, API, database and infrastructure.*
-
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/sandiipsharma"><img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn"/></a>
 <a href="mailto:sandipsharm4321@gmail.com"><img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
@@ -16,29 +12,26 @@
 
 <br/>
 
-## ✦ About Me
+## ✦ About
 
 <table>
 <tr>
-<td width="34%" valign="top" align="center">
+<td width="32%" valign="top" align="center">
 
-<img src="My%20Pic.jpeg" alt="Sandeep Sharma" width="240"/>
+<img src="My%20Pic.jpeg" alt="Sandeep Sharma" width="220"/>
 
-**Sandeep Sharma**<br/>
 <sub>Full-Stack Developer · India</sub>
 
 </td>
-<td width="66%" valign="top">
+<td width="68%" valign="top">
 
-I build software that real businesses run on every single day.
+I build software that real businesses run on every day.
 
-My recent focus has been a **multi-tenant operations platform** for a video-production and sales company — one system that carries a customer from their first WhatsApp enquiry, through sales, scripting, shoots and editing, to the final delivered video and invoice.
+Right now that's a **multi-tenant operations platform** for a video-production company — one system that takes a customer from their first WhatsApp message, through sales, scripting, shoots and editing, to the delivered video and invoice.
 
-> **Correctness over cleverness.** I trace every bug to its root cause.
->
-> **Systems people can operate.** Clear switches, readable logs, predictable behaviour.
->
-> **Shipping safely.** Small commits, type-checked builds, a backup before every deploy.
+> **Correctness over cleverness** — every bug traced to its root cause.<br/>
+> **Systems people can operate** — clear switches, readable logs.<br/>
+> **Shipping safely** — small commits, typed builds, backups before deploys.
 
 </td>
 </tr>
@@ -46,7 +39,7 @@ My recent focus has been a **multi-tenant operations platform** for a video-prod
 
 <br/>
 
-## ✦ Tech Stack
+## ✦ Stack
 
 <div align="center">
 
@@ -60,16 +53,16 @@ My recent focus has been a **multi-tenant operations platform** for a video-prod
 
 | Discipline | What I do |
 | :--- | :--- |
-| **Product UI** | Role-based dashboards, data-dense tables, responsive layouts, dark and light themes, real-time updates |
-| **APIs & Business Logic** | REST services in Node.js / Express, validation, role-based access, multi-tenant data isolation |
-| **Data** | PostgreSQL schema design with Prisma, safe migrations, reporting queries, Redis caching |
-| **Real-time & Messaging** | Socket.IO, WhatsApp automation, rate-limited outbound queues, background jobs |
-| **AI** | LLM-powered agents for intake and replies, prompt design, guardrails against leaks and spam |
-| **DevOps** | Docker Compose deployments, Nginx, Ubuntu servers, backups, cron jobs with run history |
+| **Product UI** | Role-based dashboards, data-dense tables, real-time updates |
+| **APIs** | Node.js / Express services, validation, multi-tenant access control |
+| **Data** | PostgreSQL + Prisma, safe migrations, reporting, Redis caching |
+| **Messaging** | Socket.IO, WhatsApp automation, rate-limited queues, background jobs |
+| **AI** | LLM agents for intake and replies, with guardrails |
+| **DevOps** | Docker, Nginx, Ubuntu servers, backups, scheduled jobs |
 
 <br/>
 
-## ✦ GitHub Activity
+## ✦ Activity
 
 <div align="center">
 
@@ -85,42 +78,34 @@ My recent focus has been a **multi-tenant operations platform** for a video-prod
 
 ## ✦ Featured Work
 
-### ◆ Business Operations Platform
-
-*A full-stack, multi-tenant system that runs a company's entire customer lifecycle.*
+**Business Operations Platform** — *a multi-tenant system that runs a company's whole customer lifecycle.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**Sales & CRM**
-- Leads from WhatsApp, Meta Ads and the website
-- Auto-assignment by quota, availability and attendance
-- Follow-ups, deals, targets and dashboards
+**Sales & CRM**<br/>
+<sub>Leads from WhatsApp, Meta Ads and the web · auto-assignment by quota and attendance · follow-ups, deals and targets</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**Production Workflow**
-- Scripts, client approval and shoot scheduling
-- Per-client video quotas enforced at booking
-- Editing pipeline and client portal
+**Production**<br/>
+<sub>Scripts and client approval · shoot scheduling · per-client video quotas · editing pipeline and client portal</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**WhatsApp Automation**
-- Rate-limited outbound queue with kill switches
-- AI agents for intake and replies, with guardrails
+**WhatsApp Automation**<br/>
+<sub>Rate-limited outbound queue with kill switches · AI agents for intake and replies</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**People & Operations**
-- Attendance, leaves and payroll-ready records
-- Role-based workspaces, Docker deploys, PostgreSQL
+**People & Ops**<br/>
+<sub>Attendance, leaves and payroll records · role-based workspaces · Docker deploys</sub>
 
 </td>
 </tr>
@@ -128,19 +113,12 @@ My recent focus has been a **multi-tenant operations platform** for a video-prod
 
 <br/>
 
-## ✦ Let's Build Something
-
 <div align="center">
 
-I'm open to **full-stack roles**, **freelance projects** and **collaborations**.
+Open to **full-stack roles**, **freelance work** and **collaborations** — [sandipsharm4321@gmail.com](mailto:sandipsharm4321@gmail.com)
 
 <br/>
 
-<a href="https://www.linkedin.com/in/sandiipsharma"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="Connect on LinkedIn"/></a>
-<a href="mailto:sandipsharm4321@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-0D0D0D?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email me"/></a>
-
-<br/><br/>
-
-*Build consistently. Learn continuously. Make things that matter.*
+<sub><i>Build consistently. Learn continuously. Make things that matter.</i></sub>
 
 </div>
